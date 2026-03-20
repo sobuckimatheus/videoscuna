@@ -3,29 +3,29 @@ import { notFound } from 'next/navigation'
 // Configuração dos vídeos
 const videos = {
   '1': {
-    titulo: 'Día 1',
+    titulo: 'Módulo 1',
     descricao: 'Primer módulo del curso',
-    embedUrl: 'https://play.tynk.ai/p/fc82173f-e19a-4710-ab5f-1d442e7b787b',
+    embedUrl: 'https://play.tynk.ai/p/831ff895-ad7d-4cee-a82b-aeb7bf106086',
   },
   '2': {
-    titulo: 'Día 2',
+    titulo: 'Módulo 2',
     descricao: 'Segundo módulo del curso',
-    embedUrl: 'https://play.tynk.ai/p/2e6d3c7e-8e80-4e98-b15b-a428545c1290',
+    embedUrl: 'https://play.tynk.ai/p/2c235033-7f3f-4441-8086-da260ae1ec0e',
   },
   '3': {
-    titulo: 'Día 3',
+    titulo: 'Módulo 3',
     descricao: 'Tercer módulo del curso',
-    embedUrl: 'https://play.tynk.ai/p/4a98f53f-7a52-4541-a62a-6a2a9928f097',
+    embedUrl: 'https://play.tynk.ai/p/b712d977-b46a-4432-ab70-2b2d9b7a0082',
   },
   '4': {
-    titulo: 'Día 4',
+    titulo: 'Módulo 4',
     descricao: 'Cuarto módulo del curso',
-    embedUrl: 'https://play.tynk.ai/p/a60aa89a-084e-4781-bd25-7ead86a98729',
+    embedUrl: 'https://play.tynk.ai/p/067a8bd6-905d-462f-8d1d-68fe28171849',
   },
   '5': {
-    titulo: 'Día 5',
+    titulo: 'Módulo 5',
     descricao: 'Quinto módulo del curso',
-    embedUrl: 'https://play.tynk.ai/p/8f7da9b0-985b-4c2f-96ae-b361f52ccff1',
+    embedUrl: 'https://play.tynk.ai/p/5a990350-fcc3-470a-8d1c-706d376e6322',
   },
 }
 
@@ -79,14 +79,14 @@ export default async function ModuloPage({ params }: PageProps) {
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                 </svg>
-                Día Anterior
+                Módulo Anterior
               </a>
             ) : (
               <div />
             )}
 
             <span className="text-white font-semibold">
-              Día {id} de 5
+              Módulo {id} de 5
             </span>
 
             {parseInt(id) < 5 ? (
@@ -94,7 +94,7 @@ export default async function ModuloPage({ params }: PageProps) {
                 href={`/modulo/${parseInt(id) + 1}`}
                 className="text-white hover:text-purple-300 transition-colors flex items-center gap-2"
               >
-                Próximo Día
+                Próximo Módulo
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
@@ -107,7 +107,7 @@ export default async function ModuloPage({ params }: PageProps) {
 
         {/* Lista de todos os módulos */}
         <div className="max-w-5xl mx-auto mt-8">
-          <h2 className="text-2xl font-bold text-white mb-4">Todos los Días</h2>
+          <h2 className="text-2xl font-bold text-white mb-4">Todos los Módulos</h2>
           <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
             {Object.entries(videos).map(([moduleId, moduleVideo]) => (
               <a

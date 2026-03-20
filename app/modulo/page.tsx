@@ -1,10 +1,10 @@
 export default function ModulosPage() {
   const modulos = [
-    { id: 1, titulo: 'Día 1', descricao: 'Primer día del programa' },
-    { id: 2, titulo: 'Día 2', descricao: 'Segundo día del programa' },
-    { id: 3, titulo: 'Día 3', descricao: 'Tercer día del programa' },
-    { id: 4, titulo: 'Día 4', descricao: 'Cuarto día del programa' },
-    { id: 5, titulo: 'Día 5', descricao: 'Quinto día del programa' },
+    { id: 1, titulo: 'Módulo 1', descricao: 'Primer módulo del programa' },
+    { id: 2, titulo: 'Módulo 2', descricao: 'Segundo módulo del programa' },
+    { id: 3, titulo: 'Módulo 3', descricao: 'Tercer módulo del programa' },
+    { id: 4, titulo: 'Módulo 4', descricao: 'Cuarto módulo del programa' },
+    { id: 5, titulo: 'Módulo 5', descricao: 'Quinto módulo del programa' },
   ]
 
   return (
@@ -16,7 +16,7 @@ export default function ModulosPage() {
             Del Brazo a la Cuna en 7 Días
           </h1>
           <p className="text-xl text-slate-300">
-            Elige un día para comenzar
+            Elige un módulo para comenzar
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export default function ModulosPage() {
               📚 Sobre el Programa
             </h3>
             <p className="text-slate-300 leading-relaxed">
-              Este programa contiene 5 días de contenido esencial. Puedes ver los videos en el orden que prefieras,
+              Este programa contiene 5 módulos de contenido esencial. Puedes ver los videos en el orden que prefieras,
               pero recomendamos seguir la secuencia para un mejor aprovechamiento del contenido.
             </p>
           </div>
